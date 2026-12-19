@@ -5,7 +5,7 @@
 - version: 1.0.0
 - issue: #1
 - run_id: 01a28c6d-4809-72f0-b1dd-a91fe365cf29
-- commit_sha: PENDING_COMMIT_SHA
+- commit_sha: aebba93016fdf633ee34df1ee33abe9400bee37e
 - requirements:
   - persona-sam-scope: { "data": { "persona_id": "sam", "reply": "At 09:00: The test shop gets a handful of orders a day." }, "error": null, "grade": null, "ok": true }
   - persona-sam-rules: { "data": { "persona_id": "sam", "reply": "A handful of test orders." }, "error": null, "grade": null, "ok": true }
